@@ -1,6 +1,27 @@
-# cursor-harness
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=cursor_harness">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">cursor-harness</h3>
+  </a>
+</p>
 
-Local A/B comparison tool that measures what [Unblocked](https://getunblocked.com) adds to Cursor's coding agent.
+<p align="center">
+  Run and measure Cursor CLI agent tasks with Unblocked context tracking
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=cursor_harness"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=cursor_harness"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=cursor_harness"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=cursor_harness"><strong>Unblocked</strong></a>
+</p>
+
+---
+
+Local A/B comparison tool that measures what [Unblocked](https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=cursor_harness) adds to Cursor's coding agent.
 
 Runs the same task twice through Cursor CLI (`agent`) — once without Unblocked context, once with — and produces a structured comparison of cost, time, and code changes.
 
@@ -17,7 +38,7 @@ Both runs use Cursor-managed worktrees branched from the same commit. No manual 
 
 - [Bun](https://bun.sh) (`curl -fsSL https://bun.sh/install | bash`)
 - [Cursor CLI](https://cursor.com) (`agent` binary in your PATH)
-- [Unblocked CLI](https://getunblocked.com) (`unblocked` binary in your PATH, authenticated)
+- [Unblocked CLI](https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=cursor_harness) (`unblocked` binary in your PATH, authenticated)
 
 ## Setup
 
